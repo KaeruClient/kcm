@@ -3,7 +3,4 @@ project(Sample)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(Sample main.cpp
-        Address.hpp
-        utils/patch.hpp
-        utils/protect.hpp)
+add_executable(Sample main.cpp address.hpp)
